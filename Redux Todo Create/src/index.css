@@ -1,0 +1,77 @@
+/* Container for the todo item */
+body{
+  font-family: 'Inter', sans-serif;
+  font-weight: 500; 
+}
+
+.todo-container {
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 20px;
+  width: 300px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+/* ID styling */
+.todo-id {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 5px;
+}
+
+/* Title styling */
+.todo-title {
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+/* Completed text */
+.todo-completed {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 15px;
+}
+
+/* Button container */
+.todo-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+/* Remove button styling */
+.remove-btn {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.remove-btn:hover {
+  background-color: #c0392b;
+}
+
+/* Toggle button styling */
+.toggle-btn {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.toggle-btn:hover {
+  background-color: #2980b9;
+}
